@@ -1,0 +1,7 @@
+DataBento
+1. Does have all imbalances for Nasdaq up to 5yrs history - costs less than $1 per ticker for 5yrs of history
+2. Does not have any imbalance data for NYSE equities (tried - KO)
+3. Getting BBO-1s data for all tickers costs about 9$ per ticker for 5yrs (includes price/volume bid/ask prices/sizes)
+4. Getting all trades for a ticker over 5yrs costs about $30 per ticker
+5. Getting TBBO data for a ticker over 5yrs costs about $55 per ticker
+6. Getting OHLCV-1s for a ticker over 5yrs costs about $12 per ticker
